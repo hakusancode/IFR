@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "edition": "kr",
+  "headline": "증시 방파제 실탄, 20조원까지 커지나",
+  "issue_title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
+  "sources": [
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026112974177",
+      "published": "2026-11-29T20:43:18+09:00",
+      "images": []
+    },
+    {
+      "title": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261129053400002",
+      "published": "2026-11-29T19:34:53+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2025/12/24/PYH2025122408470001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "증안펀드 20조원까지 커지나…5대 금융 최대 2조씩 검토",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261128040900002",
+      "published": "2026-11-29T05:35:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/08/02/PYH2026080205460001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261128040600002",
+      "published": "2026-11-29T05:34:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/27/PYH2026112712380001300_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112516440001301_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "5대 금융, 2조씩 더 늘려 20조로 확대 검토",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "발동요건 재논의…공매도 금지엔 당국 난색",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "실탄 규모 확정 여부 주목",
+      "source": "연합뉴스"
+    }
+  ]
+}
