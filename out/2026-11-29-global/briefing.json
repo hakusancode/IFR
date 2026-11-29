@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29",
+  "edition": "global",
+  "headline": "미국인 자산, 증시에 다 걸렸다",
+  "issue_title": "Americans Have More Riding on the Stock Market Than Ever",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "Americans Have More Riding on the Stock Market Than Ever",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_markets_main",
+      "published": "2026-11-28T21:02:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-01144362"
+      ]
+    },
+    {
+      "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610?mod=rss_markets_main",
+      "published": "2026-11-28T19:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-16578809"
+      ]
+    },
+    {
+      "title": "History’s warning lesson for Anthropic",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
+      "published": "2026-11-26T18:49:07+09:00",
+      "images": []
+    },
+    {
+      "title": "The fall of China’s most trusted wealth manager",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
+      "published": "2026-11-26T18:47:52+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "미국인 자산, 역대급으로 증시에 묶였다",
+      "source": "WSJ"
+    },
+    {
+      "title": "AI 랠리 뒤엔 역사적 경고가",
+      "source": "The Economist"
+    },
+    {
+      "title": "흔들리는 투자심리",
+      "source": "WSJ·The Economist"
+    },
+    {
+      "title": "다음 관전 포인트는 쏠림 현상",
+      "source": "The Economist"
+    }
+  ]
+}
