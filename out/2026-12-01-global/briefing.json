@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-01",
+  "edition": "global",
+  "headline": "엔비디아 스캔들, 국회 청문회로 번지다",
+  "issue_title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 12,
+  "articles": [
+    {
+      "title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/articles/how-marco-rubio-lit-the-match-on-the-nvidia-scandaland-avoided-the-worst-b86beb42?mod=rss_markets_main",
+      "published": "2026-12-01T19:53:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-72064337"
+      ]
+    },
+    {
+      "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
+      "published": "2026-12-01T19:33:00+09:00",
+      "images": []
+    },
+    {
+      "title": "The Bond Market Is Flashing a New Warning on AI",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "published": "2026-12-01T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-20378411"
+      ]
+    },
+    {
+      "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+      "published": "2026-12-01T19:06:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-29059739"
+      ]
+    },
+    {
+      "title": "Euro Could Stage Gradual Recovery Next Year",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+      "published": "2026-12-01T18:56:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
+      "published": "2026-12-01T16:05:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-65515140"
+      ]
+    },
+    {
+      "title": "Opinion | An Affordable Housing Credit Warning",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a?mod=rss_markets_main",
+      "published": "2026-12-01T07:57:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-39082767"
+      ]
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main",
+      "published": "2026-12-01T06:57:00+09:00",
+      "images": []
+    },
+    {
+      "title": "SpaceX and Tesla Get Closer to a Merger",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
+      "published": "2026-12-01T06:28:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-54544883"
+      ]
+    },
+    {
+      "title": "Opinion | Who’s an ‘Accredited Investor’?",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/opinion/whos-an-accredited-investor-0a1124ac?mod=rss_markets_main",
+      "published": "2026-12-01T03:23:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-72516872"
+      ]
+    },
+    {
+      "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main",
+      "published": "2026-11-30T21:45:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-38883632"
+      ]
+    },
+    {
+      "title": "Companies With Wide Moats Are the Holy Grail of Investing",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
+      "published": "2026-11-30T20:29:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-19029865"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "엔비디아 CEO, 의회 등판 예고",
+      "source": "WSJ"
+    },
+    {
+      "title": "스캔들에 불을 지핀 루비오",
+      "source": "WSJ"
+    },
+    {
+      "title": "채권시장, AI에 경고음",
+      "source": "WSJ"
+    },
+    {
+      "title": "증시는 일단 버티는 중",
+      "source": "WSJ"
+    }
+  ]
+}
