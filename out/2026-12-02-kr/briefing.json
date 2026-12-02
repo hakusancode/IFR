@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "edition": "kr",
+  "headline": "정유사 1조 보전에도 터진 반발, 왜?",
+  "issue_title": "석유협회 \"최고가격제는 최후수단…안정시 시장 기능 회복해야\"",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "석유협회 \"최고가격제는 최후수단…안정시 시장 기능 회복해야\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261202090200003",
+      "published": "2026-12-02T11:33:55+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120114390001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "'석유 최고가격제' 첫 보전액 1조 … 정유사 반발",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12223092",
+      "published": "2026-12-01T17:43:35+09:00",
+      "images": []
+    },
+    {
+      "title": "유가 하락에 출구 고심하는 정부 … 휘발유부터 단계적 정상화 가능성",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12223080",
+      "published": "2026-12-01T17:41:09+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01160104000002_L00.jpg"
+      ]
+    },
+    {
+      "title": "정부 \"손실보전, 의무 아닌 지원\" vs 업계 \"횡재세 걷은 격\"",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12223079",
+      "published": "2026-12-01T17:41:08+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/02/20261202_01160104000001_L00.jpg"
+      ]
+    },
+    {
+      "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12223062",
+      "published": "2026-12-01T17:40:02+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.1f97d9f35ccd4706bf91f6d2437b4568_R.png"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "정유사 손실보전 1조원 확정",
+      "source": "매일경제"
+    },
+    {
+      "title": "보전 범위 놓고 시각차",
+      "source": "매일경제"
+    },
+    {
+      "title": "업계, 이의신청·법적대응 예고",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "유가 하락에 출구전략 고심",
+      "source": "매일경제"
+    }
+  ]
+}
