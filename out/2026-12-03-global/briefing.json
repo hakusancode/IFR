@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03",
+  "edition": "global",
+  "headline": "젠슨 황 청문회, 반도체 랠리 발목 잡다",
+  "issue_title": "Copper Rises as Risk Appetite Improves After November Declines",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 3,
+  "articles": [
+    {
+      "title": "Copper Rises as Risk Appetite Improves After November Declines",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
+      "published": "2026-12-02T18:55:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Asian Equities Off Their Highs After Nvidia CEO’s Testimony",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main",
+      "published": "2026-12-02T14:23:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-55720733"
+      ]
+    },
+    {
+      "title": "Youngsters are AI-proofing their future careers",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+      "published": "2026-12-02T04:47:54+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "황 CEO 청문회, 아시아 증시 상승폭 줄여",
+      "source": "WSJ"
+    },
+    {
+      "title": "규제 우려로 반도체주 상승세 주춤",
+      "source": "WSJ"
+    },
+    {
+      "title": "AI 시대 대비, 청년들은 진로부터 바꾼다",
+      "source": "The Economist"
+    }
+  ]
+}
