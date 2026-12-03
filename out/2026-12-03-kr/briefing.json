@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "edition": "kr",
+  "headline": "2년2개월 만에 뚫린 1300원대 환율",
+  "issue_title": "반도체 호황에 … 원화값 1310원대",
+  "sources": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "반도체 호황에 … 원화값 1310원대",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12225486",
+      "published": "2026-12-03T17:44:24+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/04/20261204_01160112000001_S00.jpg"
+      ]
+    },
+    {
+      "title": "원·엔 환율 820원, 19년여 만에 최저",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026120382161",
+      "published": "2026-12-03T17:34:40+09:00",
+      "images": []
+    },
+    {
+      "title": "원/달러 환율 장중 1,320원 밑으로…2년 2개월만 처음",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261203150700002",
+      "published": "2026-12-03T15:53:18+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101915520001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12224716",
+      "published": "2026-12-03T09:03:11+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/03/news-p.v1.20261203.eb02f5de569e47dbaede8bdecb473b9b_R.jpeg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "원/달러 장중 1,318원대 터치",
+      "source": "연합뉴스·매일경제"
+    },
+    {
+      "title": "반도체 수출기업들의 달러 매도",
+      "source": "매일경제"
+    },
+    {
+      "title": "엔화도 동반 약세, 19년 만에 최저",
+      "source": "한국경제·매일경제"
+    },
+    {
+      "title": "내년 환율 향방은 변수 많아",
+      "source": "매일경제"
+    }
+  ]
+}
