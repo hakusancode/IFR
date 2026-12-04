@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-05",
+  "edition": "kr",
+  "headline": "AI 쇼크 번지며 코스피 반등 급제동",
+  "issue_title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
+  "sources": [
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 3,
+  "articles": [
+    {
+      "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612050916i",
+      "published": "2026-12-05T01:30:35+09:00",
+      "images": []
+    },
+    {
+      "title": "상승세 타던 코스피 '오픈AI 암초'에 급락마감…반등세 꺾이나(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261204101451008",
+      "published": "2026-12-04T16:30:36+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413250001300_P2.jpg",
+        "https://img.yna.co.kr/photo/reuters/2026/12/03/PRU20261203353301009_P2.jpg",
+        "https://img.yna.co.kr/photo/etc/up/2026/12/04/PUP20261204003001009_P2.jpg"
+      ]
+    },
+    {
+      "title": "상승세타던 코스피 '오픈AI발 암초'에 하락전환…반등세 꺾일까",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261204101400008",
+      "published": "2026-12-04T14:26:56+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/12/PYH2026111216860001300_P2.jpg",
+        "https://img.yna.co.kr/photo/reuters/2026/12/03/PRU20261203353301009_P2.jpg",
+        "https://img.yna.co.kr/photo/etc/up/2026/12/04/PUP20261204003001009_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "6거래일 상승 코스피, 하루 만에 꺾여",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "오픈AI·엔비디아발 쇼크가 불씨",
+      "source": "한국경제"
+    },
+    {
+      "title": "뉴욕증시·비트코인도 동반 흔들",
+      "source": "연합뉴스·한국경제"
+    },
+    {
+      "title": "반등세 지속 여부가 관전포인트",
+      "source": "연합뉴스"
+    }
+  ]
+}
