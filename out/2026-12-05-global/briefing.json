@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-05",
+  "edition": "global",
+  "headline": "엔비디아 발목잡은 내부통제 결함",
+  "issue_title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 27,
+  "articles": [
+    {
+      "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5?mod=rss_markets_main",
+      "published": "2026-12-05T11:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-34306471"
+      ]
+    },
+    {
+      "title": "Lessons From Years of Conversation With Warren Buffett",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/lessons-from-years-of-conversation-with-warren-buffett-4837a326?mod=rss_markets_main",
+      "published": "2026-12-05T11:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-16962909"
+      ]
+    },
+    {
+      "title": "Nvidia Should Not Be Too Big to Fail",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
+      "published": "2026-12-05T11:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-31417536"
+      ]
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+      "published": "2026-12-05T10:19:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-61049744"
+      ]
+    },
+    {
+      "title": "Opinion | A Lesson in Digital Fool’s Gold",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
+      "published": "2026-12-05T07:38:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-69328440"
+      ]
+    },
+    {
+      "title": "Wall Street’s AI Revival Is Running on Fumes",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+      "published": "2026-12-05T07:18:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-89852685"
+      ]
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
+      "published": "2026-12-05T07:09:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-49803959"
+      ]
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=rss_markets_main",
+      "published": "2026-12-05T06:57:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-11194813"
+      ]
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?mod=rss_markets_main",
+      "published": "2026-12-05T06:53:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-38727190"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+      "published": "2026-12-05T06:52:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-46639026"
+      ]
+    },
+    {
+      "title": "Oil Futures Extend Losses on Supply Outlook",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
+      "published": "2026-12-05T05:51:00+09:00",
+      "images": []
+    },
+    {
+      "title": "U.S. Natural Gas Futures Give Back Some Gains",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a?mod=rss_markets_main",
+      "published": "2026-12-05T05:24:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "published": "2026-12-05T04:24:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-32176848"
+      ]
+    },
+    {
+      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+      "published": "2026-12-05T03:58:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-39098191"
+      ]
+    },
+    {
+      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "published": "2026-12-05T03:52:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-451128"
+      ]
+    },
+    {
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+      "published": "2026-12-05T02:02:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-304885"
+      ]
+    },
+    {
+      "title": "How One Walmart Executive Changed Card Fees Everywhere",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+      "published": "2026-12-05T02:01:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-80301316"
+      ]
+    },
+    {
+      "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?mod=rss_markets_main",
+      "published": "2026-12-05T01:38:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-46412164"
+      ]
+    },
+    {
+      "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+      "published": "2026-12-04T23:14:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+      "published": "2026-12-04T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-62993382"
+      ]
+    },
+    {
+      "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5?mod=rss_markets_main",
+      "published": "2026-12-04T18:52:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-33690245"
+      ]
+    },
+    {
+      "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
+      "published": "2026-12-04T15:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-59735466"
+      ]
+    },
+    {
+      "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
+      "published": "2026-12-04T14:05:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-58094378"
+      ]
+    },
+    {
+      "title": "Is AI to blame for the graduate recession?",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+      "published": "2026-12-03T21:15:43+09:00",
+      "images": []
+    },
+    {
+      "title": "Is OPEC about to implode?",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+      "published": "2026-12-03T19:23:19+09:00",
+      "images": []
+    },
+    {
+      "title": "Diversifying supply chains is hard—just ask Europe",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+      "published": "2026-12-03T19:19:15+09:00",
+      "images": []
+    },
+    {
+      "title": "Unpacking Warren Buffett’s remarkable record",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+      "published": "2026-12-03T07:49:25+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "실적 발표 미룬 엔비디아",
+      "source": "WSJ"
+    },
+    {
+      "title": "너무 커서 못 건드린다는 우려",
+      "source": "WSJ"
+    },
+    {
+      "title": "기술주 전반 동반 추락",
+      "source": "WSJ"
+    },
+    {
+      "title": "다음 관전 포인트는 신뢰 회복",
+      "source": "WSJ"
+    }
+  ]
+}
