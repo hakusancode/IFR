@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "edition": "kr",
+  "headline": "AI 거품 경고음, 코스피를 흔들다",
+  "issue_title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261206027500003",
+      "published": "2026-12-06T16:00:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206027500003_01_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "베테랑 부장의 노하우를 AI에 담는다…신한금융, 내년 그룹 전체로 확대",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12227055",
+      "published": "2026-12-06T13:06:42+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261206.f2b3c1027e2d4a44b9ccddb4953a97b4_R.jpg"
+      ]
+    },
+    {
+      "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261206023100003",
+      "published": "2026-12-06T12:00:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/08/18/PYH2026081812120001300_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206023100003_01_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "'부장님 닮은 AI' 만드는 신한금융…내년 그룹 전반 확대",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261204166500002",
+      "published": "2026-12-06T09:00:07+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204166500002_01_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261205028400008",
+      "published": "2026-12-06T06:00:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413180001300_P2.jpg",
+        "https://img.yna.co.kr/photo/reuters/2026/11/23/PRU20261123115101009_P2.jpg",
+        "https://img.yna.co.kr/photo/reuters/2026/12/05/PRU20261205069101009_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "코스피·코스닥 동반 급락",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "오픈AI발 악재가 불씨",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "그래도 멈추지 않는 AI 투자",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "AI 확산, 청년 채용엔 그림자",
+      "source": "연합뉴스"
+    }
+  ]
+}
