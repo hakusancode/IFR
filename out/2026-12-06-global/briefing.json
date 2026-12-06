@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-06",
+  "edition": "global",
+  "headline": "은퇴 최대 난제는 포트폴리오 아닌 '집'",
+  "issue_title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 3,
+  "articles": [
+    {
+      "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main",
+      "published": "2026-12-06T10:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-16953134"
+      ]
+    },
+    {
+      "title": "10 of the Best Wealth Management Firms: Well-Known Fiduciary Investment Companies to Consider",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-wealth-management-firms?mod=rss_markets_main",
+      "published": "2026-12-06T08:51:00+09:00",
+      "images": [
+        "https://www.wsj.com/buyside/content-images/3856fbbe-6daa-4684-9ab2-f6d7ccf3c2df"
+      ]
+    },
+    {
+      "title": "The Toll of Caring for Both Your Parents and Children",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/health/wellness/the-toll-of-caring-for-both-your-parents-and-children-ed67397d?mod=rss_markets_main",
+      "published": "2026-12-05T22:05:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-31186859"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "은퇴자들의 최대 고민, 바로 '집'",
+      "source": "WSJ"
+    },
+    {
+      "title": "부모와 자녀를 동시에 돌보는 부담",
+      "source": "WSJ"
+    },
+    {
+      "title": "믿을 수 있는 자산관리사를 찾아라",
+      "source": "WSJ"
+    },
+    {
+      "title": "집·가족·자산 아우르는 설계 필요",
+      "source": "WSJ"
+    }
+  ]
+}
