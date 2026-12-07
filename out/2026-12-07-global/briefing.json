@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "edition": "global",
+  "headline": "미국 고용쇼크, 아시아 증시 출렁",
+  "issue_title": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 8,
+  "articles": [
+    {
+      "title": "Asian Currencies Mixed as Traders Digest U.S. Jobs Report",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+      "published": "2026-12-07T12:22:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "published": "2026-12-07T10:39:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?mod=rss_markets_main",
+      "published": "2026-12-07T09:59:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
+      "published": "2026-12-07T09:55:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
+      "published": "2026-12-07T09:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-20252935"
+      ]
+    },
+    {
+      "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
+      "published": "2026-12-07T01:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-59626755"
+      ]
+    },
+    {
+      "title": "Stock Funds Are Up 7% as the Year Nears End",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
+      "published": "2026-12-07T00:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-85317401"
+      ]
+    },
+    {
+      "title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7?mod=rss_markets_main",
+      "published": "2026-12-06T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-92919434"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "아시아 통화 혼조세",
+      "source": "WSJ"
+    },
+    {
+      "title": "부진한 미국 고용, 불확실성 키워",
+      "source": "WSJ"
+    },
+    {
+      "title": "반도체주가 닛케이 끌어올려",
+      "source": "WSJ"
+    },
+    {
+      "title": "연준 결정과 물가지표 주시",
+      "source": "WSJ"
+    }
+  ]
+}
