@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-08",
+  "edition": "kr",
+  "headline": "삼전닉스 달러는 넘치는데 은행은 운다",
+  "issue_title": "'삼전닉스 달러' 유입에 은행권 외환 수익 급증",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "'삼전닉스 달러' 유입에 은행권 외환 수익 급증",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12228084",
+      "published": "2026-12-07T17:34:16+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/08/20261208_01110112000003_S00.jpg"
+      ]
+    },
+    {
+      "title": "[특징주] AI 투심 불안에 삼전닉스, 각각 1%대 하락…2거래일 연속↓(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261207032451008",
+      "published": "2026-12-07T16:01:26+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/10/29/29/PCM20261029000029990_P2.jpg"
+      ]
+    },
+    {
+      "title": "[외환] 원/달러 환율 8.3원 내린 1,314.4원(15:30 기준가)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261207117700002",
+      "published": "2026-12-07T15:34:38+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207117700002_01_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "바클레이즈 \"기업 달러 매도에 원화 강세 지속…내년말 1,230원\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261207114100008",
+      "published": "2026-12-07T15:22:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2024/07/17/PYH2024071706650001300_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207114100008_02_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "조 단위로 벌었는데 먹고 살 걱정…은행 수익지표 6개월째 추락중",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12227502",
+      "published": "2026-12-07T10:03:21+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.eff629fd7daa45478696325b6e5b09f8_R.png"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "달러 넘치는 은행권, 외환수익 급증",
+      "source": "매일경제"
+    },
+    {
+      "title": "기업 달러 매도가 원화 강세 이끈다",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "정작 은행 수익지표는 6개월째 추락",
+      "source": "매일경제"
+    },
+    {
+      "title": "삼전닉스 주가는 2거래일 연속 하락",
+      "source": "연합뉴스"
+    }
+  ]
+}
