@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-09",
+  "edition": "global",
+  "headline": "코스피 목표 뚝, AI거품 터지나",
+  "issue_title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 8,
+  "articles": [
+    {
+      "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
+      "published": "2026-12-09T13:51:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Citi Lowers Kospi Target to 7500 on 2027 Earnings Uncertainty",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-3-as-chip-metals-stocks-weigh-e6028dc9?mod=rss_markets_main",
+      "published": "2026-12-09T11:27:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+      "published": "2026-12-09T10:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-09066978"
+      ]
+    },
+    {
+      "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
+      "published": "2026-12-09T09:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-91557931"
+      ]
+    },
+    {
+      "title": "Crude Oil Snaps 3-Day Losing Streak",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+      "published": "2026-12-09T05:53:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Trend Colder Lifts Natural Gas",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main",
+      "published": "2026-12-09T05:52:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Stock markets are tuning out Trump on tariffs",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+      "published": "2026-12-08T06:49:59+09:00",
+      "images": []
+    },
+    {
+      "title": "The stock market has become impossible to value",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+      "published": "2026-12-07T03:19:02+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "씨티, 코스피 목표치 큰 폭 하향",
+      "source": "WSJ"
+    },
+    {
+      "title": "AI 열풍 뒤의 그림자, 생각보다 깊다",
+      "source": "WSJ"
+    },
+    {
+      "title": "엔비디아, 회계감사가 쥔 열쇠",
+      "source": "WSJ"
+    },
+    {
+      "title": "유가도 흔들, 2027년까지 공급과잉 전망",
+      "source": "WSJ"
+    }
+  ]
+}
