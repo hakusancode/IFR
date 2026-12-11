@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11",
+  "edition": "kr",
+  "headline": "연준 인상 충격, 한국 증시 휘청",
+  "issue_title": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "한미 금리차 다시 1%P 벌어져 … 한은, 소비 부진에 추가긴축 '고심'",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12231246",
+      "published": "2026-12-10T17:36:28+09:00",
+      "images": []
+    },
+    {
+      "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261210153500002",
+      "published": "2026-12-10T15:56:02+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121012190001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "트럼프에 선 긋는 ‘트럼프의 남자’ … 연준 의장과 대통령의 충돌 본격화 될까",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12231064",
+      "published": "2026-12-10T15:55:05+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.bc71c9ddf27749f9b3b0bbc7cd71d0f3_R.png"
+      ]
+    },
+    {
+      "title": "[특징주] 美 금리인상에 부동산주 약세 마감…이자부담 우려(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261210078751008",
+      "published": "2026-12-10T15:51:30+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/10/AKR20261210078751008_01_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "\"주가등락에 집중안해\"…워시, '연준 풋' 월가 기대에 찬물",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261210146000009",
+      "published": "2026-12-10T15:34:44+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/ap/2026/12/10/PAP20261210091301009_P2.jpg",
+        "https://img.yna.co.kr/photo/etc/epa/2026/12/10/PEP20261210095201009_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "미국, 기준금리 또 올렸다",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "연준, 내년에도 인상 예고",
+      "source": "매일경제"
+    },
+    {
+      "title": "국내 증시, 금리 충격에 출렁",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "워시 의장 \"주가 등락에 집중 안 해\"",
+      "source": "연합뉴스"
+    }
+  ]
+}
