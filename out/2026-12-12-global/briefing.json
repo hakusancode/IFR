@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-12",
+  "edition": "global",
+  "headline": "유가 폭락이 가린 AI버블 공포",
+  "issue_title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 12,
+  "articles": [
+    {
+      "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+      "published": "2026-12-12T08:02:00+09:00",
+      "images": []
+    },
+    {
+      "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+      "published": "2026-12-12T07:13:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-79783477"
+      ]
+    },
+    {
+      "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+      "published": "2026-12-12T07:04:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-17371343"
+      ]
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main",
+      "published": "2026-12-12T07:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-82129954"
+      ]
+    },
+    {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
+      "published": "2026-12-12T06:53:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-84254232"
+      ]
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
+      "published": "2026-12-12T06:53:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-11194813"
+      ]
+    },
+    {
+      "title": "Natural Gas Finish Week Nearly 11% Higher",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
+      "published": "2026-12-12T05:28:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Comex Gold Ends the Week 0.95% Lower at $3720.60",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
+      "published": "2026-12-12T03:47:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Health Care Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main",
+      "published": "2026-12-12T02:29:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-07626629"
+      ]
+    },
+    {
+      "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+      "published": "2026-12-11T23:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-61164158"
+      ]
+    },
+    {
+      "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+      "published": "2026-12-10T19:10:45+09:00",
+      "images": []
+    },
+    {
+      "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+      "published": "2026-12-10T07:23:54+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "미국증시, 요동친 한 주 마감",
+      "source": "WSJ"
+    },
+    {
+      "title": "AI 버블 경계론과 유가 급락 충돌",
+      "source": "WSJ"
+    },
+    {
+      "title": "달러인덱스는 주간 기준 상승 마감",
+      "source": "WSJ"
+    }
+  ]
+}
