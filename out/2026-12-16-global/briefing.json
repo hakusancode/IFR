@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "edition": "global",
+  "headline": "물가 둔화됐다는데 왜 다들 불안해할까",
+  "issue_title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 6,
+  "articles": [
+    {
+      "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
+      "published": "2026-12-15T23:52:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-13754603"
+      ]
+    },
+    {
+      "title": "Euro Could Fall Below $1.07 if Dollar Rises Further",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+      "published": "2026-12-15T23:22:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Stock Market Today: Dow Slips; Oracle Shares Rally After Earnings",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
+      "published": "2026-12-15T18:54:37+09:00",
+      "images": [
+        "https://images.wsj.net/im-925349"
+      ]
+    },
+    {
+      "title": "European Indexes Follow U.S., Asia Lower",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main",
+      "published": "2026-12-15T17:38:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Gold Rises Ahead of U.S. Inflation Data",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
+      "published": "2026-12-15T17:34:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Opinion | The Man Who Saved Canada",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_markets_main",
+      "published": "2026-12-15T07:33:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-26655759"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "도매물가는 꺾였는데 증시는 흔들",
+      "source": "WSJ"
+    },
+    {
+      "title": "연준에 대한 경계심이 발목 잡아",
+      "source": "WSJ"
+    },
+    {
+      "title": "안전자산으로 자금 쏠림",
+      "source": "WSJ"
+    },
+    {
+      "title": "관건은 다음 물가 지표",
+      "source": "WSJ"
+    }
+  ]
+}
