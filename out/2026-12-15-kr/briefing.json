@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-15",
+  "edition": "kr",
+  "headline": "코스피 5천 턱걸이, 삼성전자 휘청",
+  "issue_title": "삼성전자 2%대 하락 마감…장중 시총 1천조원 밑돌기도(종합2보)",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 6,
+  "articles": [
+    {
+      "title": "삼성전자 2%대 하락 마감…장중 시총 1천조원 밑돌기도(종합2보)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261215043152008",
+      "published": "2026-12-15T16:09:11+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/10/29/28/PCM20261029000028990_P2.jpg"
+      ]
+    },
+    {
+      "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261215140351008",
+      "published": "2026-12-15T16:06:56+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121517130001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "[특징주] '모두의AI' 참여사 주가 혼조 마감…AI에이전트주↑(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261215049351008",
+      "published": "2026-12-15T15:50:10+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121415920001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "코스피, 장중 4%대로 낙폭 확대…4,900선도 위태(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261215070851008",
+      "published": "2026-12-15T13:34:33+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121503000001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "삼성전자 장중 2%대로 낙폭 확대…12거래일만 시총 1천조 하회(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261215043151008",
+      "published": "2026-12-15T12:58:36+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/10/29/28/PCM20261029000028990_P2.jpg"
+      ]
+    },
+    {
+      "title": "“올해도 배당 못 받나요”…현대해상·한화손보, 1년 새 1조2000억 더 묶였다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12234390",
+      "published": "2026-12-15T10:12:54+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/15/news-p.v1.20261215.65b83a84a71846a5933d46eb6d8a1b26_R.png"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "코스피 급락, 5천선 간신히 사수",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "AI 테마주는 희비 엇갈려",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "변동성 장세, 당분간 지속될 듯",
+      "source": "연합뉴스"
+    }
+  ]
+}
