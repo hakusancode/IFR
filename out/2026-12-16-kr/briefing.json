@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "edition": "kr",
+  "headline": "취업자 늘었다지만 청년은 얼어붙었다",
+  "issue_title": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저(종합2보)",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 8,
+  "articles": [
+    {
+      "title": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저(종합2보)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261216020753002",
+      "published": "2026-12-16T10:28:06+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603400001300_P2.jpg",
+        "https://img.yna.co.kr/etc/graphic/YH/2026/12/16/GYH2026121600010004402_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602930001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "정부 \"국민일자리 프로젝트 추진 방안 연내 발표\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261216034600002",
+      "published": "2026-12-16T09:00:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121602940001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "취업자 5개월 만에 최소폭 증가…청년 고용률 2020년 이후 최저(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261216020752002",
+      "published": "2026-12-16T08:44:50+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P2.jpg",
+        "https://img.yna.co.kr/etc/graphic/YH/2026/12/16/GYH2026121600010004402_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121603400001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "[속보] 11월 취업자 9만4000명 늘어…5개월만 최소폭 증가",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12235248",
+      "published": "2026-12-16T08:03:09+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/16/news-p.v1.20261216.224d72c15da84dca886a34a89a473efb_R.jpg"
+      ]
+    },
+    {
+      "title": "[2보] 11월 취업자 증가 폭 10만명 밑으로…내수·청년 고용 한파",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261216020751002",
+      "published": "2026-12-16T08:01:31+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "[1보] 11월 취업자 9만4천명 늘어…5개월만 최소폭 증가",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261216020700002",
+      "published": "2026-12-16T08:00:04+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "서울 단독주택 공시가 5.4%↑ … 내년 보유세 최대 50% 뛴다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12234951",
+      "published": "2026-12-15T17:49:00+09:00",
+      "images": []
+    },
+    {
+      "title": "\"주담대 변동금리 오르겠네\" … 코픽스 3년만에 최고 수준",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12234905",
+      "published": "2026-12-15T17:40:01+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/16/20261216_01160113000002_S00.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "11월 취업자 증가폭 5개월 만에 최소",
+      "source": "연합뉴스·매일경제"
+    },
+    {
+      "title": "청년 고용률, 2020년 이후 최저",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "내수 한파가 고용까지 번졌다",
+      "source": "매일경제"
+    },
+    {
+      "title": "정부, 연내 '국민일자리 프로젝트' 발표 예고",
+      "source": "연합뉴스"
+    }
+  ]
+}
