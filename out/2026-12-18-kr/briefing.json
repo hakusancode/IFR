@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-18",
+  "edition": "kr",
+  "headline": "4대 은행 모두 뚫렸다…AI 해킹의 경고",
+  "issue_title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 7,
+  "articles": [
+    {
+      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261217165300011",
+      "published": "2026-12-17T18:00:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217165300011_01_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261217172100002",
+      "published": "2026-12-17T17:47:08+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102815070001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "4대銀, 석달새 AI 해킹에 다 뚫렸다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12236870",
+      "published": "2026-12-17T17:14:41+09:00",
+      "images": []
+    },
+    {
+      "title": "4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261217145451002",
+      "published": "2026-12-17T17:13:54+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/09/PYH2026110901830001300_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121718580001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "“금융권 해킹, 기본부터 뚫렸다…경영진·현장 단절이 문제”",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/it/12236864",
+      "published": "2026-12-17T17:12:55+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.0d70bd03b119451f92fab39db855747e_R.jpg"
+      ]
+    },
+    {
+      "title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261217145400002",
+      "published": "2026-12-17T16:01:09+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/09/PYH2026110901830001300_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121718580001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12236575",
+      "published": "2026-12-17T13:06:38+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261002.dfc91e816776453f8c95b6bfe851fcb8_R.jpeg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "국민·신한·하나 이어 우리은행까지",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "2차 인증까지 뚫은 AI 해킹",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "경영진과 현장의 단절이 근본 원인",
+      "source": "매일경제"
+    },
+    {
+      "title": "금융권 전체의 보안 재설계 과제로",
+      "source": "연합뉴스·매일경제"
+    }
+  ]
+}
