@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-17",
+  "edition": "global",
+  "headline": "AI 공포 가라앉자 기술주 다시 웃다",
+  "issue_title": "Asian Stocks Mostly Higher as Investors Weigh Tech Deals, Fed Outlook",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 12,
+  "articles": [
+    {
+      "title": "Asian Stocks Mostly Higher as Investors Weigh Tech Deals, Fed Outlook",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+      "published": "2026-12-17T11:38:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-10174806"
+      ]
+    },
+    {
+      "title": "Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "published": "2026-12-17T09:48:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main",
+      "published": "2026-12-17T06:56:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-90906567"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main",
+      "published": "2026-12-17T06:41:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-35268271"
+      ]
+    },
+    {
+      "title": "Tech Stocks Bounce Back",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+      "published": "2026-12-17T06:13:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-87840372"
+      ]
+    },
+    {
+      "title": "Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
+      "published": "2026-12-17T05:55:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Opinion | Lowering the Fiduciary Bar",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/opinion/lowering-the-fiduciary-bar-b10caa0e?mod=rss_markets_main",
+      "published": "2026-12-17T05:47:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-28637837"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Rise as Tech Bounces Back",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+      "published": "2026-12-17T04:19:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-78733970"
+      ]
+    },
+    {
+      "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
+      "published": "2026-12-17T04:14:00+09:00",
+      "images": []
+    },
+    {
+      "title": "iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/pro/bankruptcy/iheartmedia-taps-restructuring-advisers-as-its-debt-prices-plunge-d87d4add?mod=rss_markets_main",
+      "published": "2026-12-17T01:46:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-01642117"
+      ]
+    },
+    {
+      "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
+      "published": "2026-12-17T00:15:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main",
+      "published": "2026-12-16T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-30814114"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "기술주 반등에 뉴욕증시 상승 마감",
+      "source": "WSJ"
+    },
+    {
+      "title": "빅테크 거래 소식에 AI 불안 진정",
+      "source": "WSJ"
+    },
+    {
+      "title": "아시아 증시도 동반 상승",
+      "source": "WSJ"
+    },
+    {
+      "title": "관전포인트는 일본은행과 연준",
+      "source": "WSJ"
+    }
+  ]
+}
