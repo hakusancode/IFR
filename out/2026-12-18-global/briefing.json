@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-18",
+  "edition": "global",
+  "headline": "AI 랜드러시, 전 세계 증시를 들썩이다",
+  "issue_title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 25,
+  "articles": [
+    {
+      "title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+      "published": "2026-12-18T10:29:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Gold Wavers as Markets Weigh Central Bank Decisions",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+      "published": "2026-12-18T10:17:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Nikkei Rises 1.4%, Tracking Wall Street’s Rally",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+      "published": "2026-12-18T10:05:00+09:00",
+      "images": []
+    },
+    {
+      "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+      "published": "2026-12-18T09:51:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-58859891"
+      ]
+    },
+    {
+      "title": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
+      "published": "2026-12-18T09:35:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-82214164"
+      ]
+    },
+    {
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+      "published": "2026-12-18T09:16:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-43843574"
+      ]
+    },
+    {
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+      "published": "2026-12-18T08:21:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-06770573"
+      ]
+    },
+    {
+      "title": "WSJ Dollar Index Falls 0.39% to 100.47",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+      "published": "2026-12-18T07:53:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main",
+      "published": "2026-12-18T07:49:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-90906567"
+      ]
+    },
+    {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
+      "published": "2026-12-18T07:47:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-84254232"
+      ]
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
+      "published": "2026-12-18T07:46:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-49803959"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Surge as AI Optimism Rekindles",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main",
+      "published": "2026-12-18T06:52:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-36280161"
+      ]
+    },
+    {
+      "title": "Tech Stocks Soar as Investors Rush Back in to AI",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
+      "published": "2026-12-18T06:44:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-87421054"
+      ]
+    },
+    {
+      "title": "‘The Madness of Markets’ Review: The Psychology of Investors",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
+      "published": "2026-12-18T06:33:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-50430252"
+      ]
+    },
+    {
+      "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
+      "published": "2026-12-18T01:53:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-60646590"
+      ]
+    },
+    {
+      "title": "Canada Producer Prices Drop 2.9% in November",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
+      "published": "2026-12-17T23:34:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-59883041"
+      ]
+    },
+    {
+      "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+      "published": "2026-12-17T23:13:00+09:00",
+      "images": [
+        "https://www.wsj.com/buyside/content-images/a8ae897f-5089-409c-97ed-81063d36da0e"
+      ]
+    },
+    {
+      "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
+      "published": "2026-12-17T22:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-25081025"
+      ]
+    },
+    {
+      "title": "We’re Watching the Wrong Stock Market Target",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
+      "published": "2026-12-17T20:16:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-23077933"
+      ]
+    },
+    {
+      "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+      "published": "2026-12-17T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-76563438"
+      ]
+    },
+    {
+      "title": "The Search for Value in the Stock Market Has Become Really Weird",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
+      "published": "2026-12-17T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-76474639"
+      ]
+    },
+    {
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
+      "published": "2026-12-17T18:48:10+09:00",
+      "images": [
+        "https://images.wsj.net/im-925349"
+      ]
+    },
+    {
+      "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+      "published": "2026-12-17T14:42:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-10174806"
+      ]
+    },
+    {
+      "title": "How the Grinch stole China’s consumer spending",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+      "published": "2026-12-17T00:57:25+09:00",
+      "images": []
+    },
+    {
+      "title": "Europe’s banks measure up to America’s better than you might think",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+      "published": "2026-12-16T04:20:17+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "닛케이, 월가 랠리 따라 1.4% 상승",
+      "source": "WSJ"
+    },
+    {
+      "title": "금값, 중앙은행 결정 앞두고 출렁",
+      "source": "WSJ"
+    },
+    {
+      "title": "유가는 지정학 리스크와 공급 사이서 줄다리기",
+      "source": "WSJ"
+    },
+    {
+      "title": "다음 변수는 중앙은행 결정",
+      "source": "WSJ"
+    }
+  ]
+}
