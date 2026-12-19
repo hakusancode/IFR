@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-19",
+  "edition": "global",
+  "headline": "미국 증시 연말 랠리, 아시아는 주춤",
+  "issue_title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+      "published": "2026-12-19T07:39:00+09:00",
+      "images": []
+    },
+    {
+      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+      "published": "2026-12-19T06:49:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-67150469"
+      ]
+    },
+    {
+      "title": "Stocks Gain To Close out the Week",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+      "published": "2026-12-19T06:31:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-68678817"
+      ]
+    },
+    {
+      "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+      "published": "2026-12-18T16:48:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-43823277"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "미국 증시, 한 주 상승 마감",
+      "source": "WSJ"
+    },
+    {
+      "title": "소비자심리·AI 기대가 쌍끌이",
+      "source": "WSJ"
+    },
+    {
+      "title": "마이크론 쇼크, 아시아로 번지다",
+      "source": "WSJ"
+    },
+    {
+      "title": "연말 장세, 변동성 주의보",
+      "source": "WSJ"
+    }
+  ]
+}
