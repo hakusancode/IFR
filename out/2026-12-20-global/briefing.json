@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-20",
+  "edition": "global",
+  "headline": "AI에게 내 돈을 맡겨봤더니",
+  "issue_title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 2,
+  "articles": [
+    {
+      "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+      "published": "2026-12-20T09:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-28108465"
+      ]
+    },
+    {
+      "title": "AI will redraw the boundaries of companies",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+      "published": "2026-12-17T19:26:02+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "기자가 AI에게 투자 맡겨봤다",
+      "source": "WSJ"
+    },
+    {
+      "title": "AI는 왜 기업 경계를 바꾸나",
+      "source": "The Economist"
+    },
+    {
+      "title": "투자 자동화, 기대와 현실 사이",
+      "source": "WSJ"
+    },
+    {
+      "title": "다음 관전 포인트",
+      "source": "The Economist·WSJ"
+    }
+  ]
+}
