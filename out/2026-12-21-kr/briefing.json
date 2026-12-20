@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-21",
+  "edition": "kr",
+  "headline": "AI 거품 논란, 증시 뒤흔들다",
+  "issue_title": "서울 야장 소음·민원 AI로 잡는다…청년들 야간경제 해법 제안",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 6,
+  "articles": [
+    {
+      "title": "서울 야장 소음·민원 AI로 잡는다…청년들 야간경제 해법 제안",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261220016500004",
+      "published": "2026-12-20T11:15:05+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220016500004_01_i_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220016500004_02_i_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220016500004_03_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "“귀찮아서 AI한테 맡겼다가 사고쳤습니다”…거짓 판례 내놓자 법조계 ‘골머리’",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12238470",
+      "published": "2026-12-20T07:07:09+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261218.77a8cf5661e146019063c25b1c50694e_R.png"
+      ]
+    },
+    {
+      "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261219057400008",
+      "published": "2026-12-20T06:40:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2020/01/28/50/PCM20200128000050990_P2.jpg"
+      ]
+    },
+    {
+      "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261219049000008",
+      "published": "2026-12-20T06:35:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219049000008_01_i_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219049000008_02_i_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219049000008_03_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "AI 불확실성에 지수·대형주는 내렸는데…'순환매'에 웃은 중소형주",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261219000600008",
+      "published": "2026-12-20T06:15:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2020/05/14/43/PCM20200514000143990_P2.jpg"
+      ]
+    },
+    {
+      "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12237893",
+      "published": "2026-12-20T06:00:00+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/20/news-p.v1.20261217.ea2a9a1abc3c4bcfabad88833dd645d5_R.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "AI 투자 지속성 논란에 증시 출렁",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "자사주 매입 완화, 효과는 미미",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "대형주 흔들릴 때 중소형주는 웃었다",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "AI 불확실성, 당분간 변수로",
+      "source": "연합뉴스"
+    }
+  ]
+}
