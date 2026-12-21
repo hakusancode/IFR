@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-22",
+  "edition": "kr",
+  "headline": "금감원장 \"레버리지 ETF 도입 후회\"",
+  "issue_title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
+  "sources": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/stock/12239598",
+      "published": "2026-12-21T17:57:08+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.2cbf6345ce7240218b7f160abc357213_R.png"
+      ]
+    },
+    {
+      "title": "이찬진 \"단일종목 레버리지 ETF 도입 후회…일부 상폐 논의\"(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261221092851002",
+      "published": "2026-12-21T17:14:13+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122108140001300_P2.jpg",
+        "https://img.yna.co.kr/photo/cms/2026/09/09/17/PCM20260909000017990_P2.jpg"
+      ]
+    },
+    {
+      "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612212976i",
+      "published": "2026-12-21T16:44:26+09:00",
+      "images": []
+    },
+    {
+      "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261221031951008",
+      "published": "2026-12-21T15:52:40+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/10/29/28/PCM20261029000028990_P2.jpg"
+      ]
+    },
+    {
+      "title": "[일문일답] 이찬진 \"삼전닉스 착시효과 분명…가계대출 총량관리 유효\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261221106300002",
+      "published": "2026-12-21T15:00:28+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122108010001300_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "삼전닉스 레버리지 ETF, 상폐 논의까지",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "변동성 착시, 왜 문제인가",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "정작 주가는 급등세",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "가계대출 조이기는 내년에도",
+      "source": "한국경제·매일경제"
+    }
+  ]
+}
