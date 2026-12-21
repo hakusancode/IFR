@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-21",
+  "edition": "global",
+  "headline": "중동 긴장감, 유가부터 증시까지 흔들다",
+  "issue_title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 7,
+  "articles": [
+    {
+      "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+      "published": "2026-12-21T10:19:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Gold Rises on Improving Sentiment",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "published": "2026-12-21T10:05:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+      "published": "2026-12-21T10:02:00+09:00",
+      "images": []
+    },
+    {
+      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
+      "published": "2026-12-21T10:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-67344411"
+      ]
+    },
+    {
+      "title": "Nikkei Rises 1.2%, Led by Electronics, Technology Stocks",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+      "published": "2026-12-21T09:58:00+09:00",
+      "images": []
+    },
+    {
+      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
+      "published": "2026-12-20T23:00:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-36609654"
+      ]
+    },
+    {
+      "title": "Nike’s Comeback Remains a Shot in the Dark",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+      "published": "2026-12-20T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-96259087"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "중동발 공급 우려에 유가 반등",
+      "source": "WSJ"
+    },
+    {
+      "title": "연준 추가 인상 기대감, 아시아 통화 짓눌러",
+      "source": "WSJ"
+    },
+    {
+      "title": "금값 상승·일본 증시도 동반 강세",
+      "source": "WSJ"
+    },
+    {
+      "title": "변수는 중동 정세와 연준 다음 행보",
+      "source": "WSJ"
+    }
+  ]
+}
