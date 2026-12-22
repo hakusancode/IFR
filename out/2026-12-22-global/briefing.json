@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-22",
+  "edition": "global",
+  "headline": "나스닥은 웃는데 신용시장은 운다",
+  "issue_title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 6,
+  "articles": [
+    {
+      "title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
+      "published": "2026-12-22T09:56:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-a689017a?mod=rss_markets_main",
+      "published": "2026-12-22T07:04:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-84254232"
+      ]
+    },
+    {
+      "title": "Stocks Climb but Tech Is Mixed",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012?mod=rss_markets_main",
+      "published": "2026-12-22T06:24:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-21058165"
+      ]
+    },
+    {
+      "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+      "published": "2026-12-21T21:06:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-67344411"
+      ]
+    },
+    {
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
+      "published": "2026-12-21T19:02:57+09:00",
+      "images": [
+        "https://images.wsj.net/im-925349"
+      ]
+    },
+    {
+      "title": "Which economy did best in 2026?",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+      "published": "2026-12-21T00:56:00+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "나스닥 4일째 상승, 그러나 속은 복잡",
+      "source": "WSJ"
+    },
+    {
+      "title": "AI 투자 열기에 신용시장은 경고음",
+      "source": "WSJ"
+    },
+    {
+      "title": "월가, 생명보험사 M&A 무산에 몸사리기",
+      "source": "WSJ"
+    },
+    {
+      "title": "연말 앞두고 AI 랠리 지속 가능성 시험대",
+      "source": "WSJ"
+    }
+  ]
+}
