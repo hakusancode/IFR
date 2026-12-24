@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "edition": "kr",
+  "headline": "금융권 연쇄 해킹, 5만9천명 정보 털렸다",
+  "issue_title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+  "sources": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 7,
+  "articles": [
+    {
+      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224170700002",
+      "published": "2026-12-24T20:15:55+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224170700002_02_i_P2.jpg"
+      ]
+    },
+    {
+      "title": "대출모집인 조회 시스템 해킹…5만9000명 주민번호 등 유출",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026122413401",
+      "published": "2026-12-24T17:38:45+09:00",
+      "images": []
+    },
+    {
+      "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224109900030",
+      "published": "2026-12-24T14:54:59+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2022/12/01/12/PCM20221201000112990_P2.jpg"
+      ]
+    },
+    {
+      "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224070551002",
+      "published": "2026-12-24T11:30:06+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122409730001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "은행연합회 해킹사고…대출모집인 5만9000명 정보 유출",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12242068",
+      "published": "2026-12-24T11:21:24+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.d3e9ec3e6349474c80aab3bb28b47b3b_R.png"
+      ]
+    },
+    {
+      "title": "은행연합회도 뚫렸다…대출모집인 5만9000명 개인정보 유출",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12242066",
+      "published": "2026-12-24T11:20:23+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.a4448fa693b14f9886ff9c73e81ace81_R.png"
+      ]
+    },
+    {
+      "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224070500002",
+      "published": "2026-12-24T11:11:20+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/04/21/28/PCM20260421000028895_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "은행연합회 해킹, 대출모집인 정보 유출",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "서울대병원도 뚫렸다",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "프랜차이즈도 랜섬웨어 공격 받아",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "잇따르는 침해, 보안 체계 도마 위에",
+      "source": "매일경제·연합뉴스"
+    }
+  ]
+}
