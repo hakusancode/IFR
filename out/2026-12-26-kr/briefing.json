@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-26",
+  "edition": "kr",
+  "headline": "세관신고 웹 뚫렸다, 86만명 정보 유출",
+  "issue_title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+  "sources": [
+    "연합뉴스"
+  ],
+  "article_count": 3,
+  "articles": [
+    {
+      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225038052002",
+      "published": "2026-12-25T15:24:52+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225038052002_01_i_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506680001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225038051002",
+      "published": "2026-12-25T14:54:05+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506720001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225038000002",
+      "published": "2026-12-25T14:43:20+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506670001300_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "관세청 세관신고 웹사이트 해킹",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "AI 이용한 해킹으로 추정",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "속보·종합 보도 잇따라",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "추가 피해 여부가 관건",
+      "source": "연합뉴스"
+    }
+  ]
+}
