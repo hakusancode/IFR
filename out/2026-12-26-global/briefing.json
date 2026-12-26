@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-26",
+  "edition": "global",
+  "headline": "연회비 500달러 전쟁, 카드업계 뒤흔들다",
+  "issue_title": "Opinion | The Benefit of High Credit-Card Interest",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 3,
+  "articles": [
+    {
+      "title": "Opinion | The Benefit of High Credit-Card Interest",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+      "published": "2026-12-26T05:00:00+09:00",
+      "images": [
+        "https://opinion-images.wsj.net/im-54905851"
+      ]
+    },
+    {
+      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+      "published": "2026-12-26T00:19:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-39056880"
+      ]
+    },
+    {
+      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+      "published": "2026-12-25T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-88924859"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "아멕스 노리는 카드사들의 총공세",
+      "source": "WSJ"
+    },
+    {
+      "title": "1978년 규제 완화가 깔아둔 판",
+      "source": "WSJ"
+    },
+    {
+      "title": "프리미엄 카드 시장, 춘추전국시대로",
+      "source": "WSJ"
+    },
+    {
+      "title": "프리미엄 카드 시장, 승자는 누구?",
+      "source": "WSJ"
+    }
+  ]
+}
