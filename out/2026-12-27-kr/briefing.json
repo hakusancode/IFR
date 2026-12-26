@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-27",
+  "edition": "kr",
+  "headline": "원룸족 절반, 배달로 끼니 해결한다",
+  "issue_title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+  "sources": [
+    "연합뉴스"
+  ],
+  "article_count": 2,
+  "articles": [
+    {
+      "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225062800030",
+      "published": "2026-12-26T11:08:01+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2025/06/29/PYH2025062906510001300_P2.jpg"
+      ]
+    },
+    {
+      "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225023400030",
+      "published": "2026-12-26T07:00:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225023400030_01_i_P2.jpg",
+        "https://img.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225023400030_02_i_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "원룸·오피스텔 거주자 절반, 무료배달로 끼니 해결",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "배민, 음식 넘어 뷰티·패션까지 배송",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "수수료 상한제, 플랫폼·자영업자 사이 딜레마",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "퀵커머스 확장, 규제 논의 향방이 변수",
+      "source": "연합뉴스"
+    }
+  ]
+}
