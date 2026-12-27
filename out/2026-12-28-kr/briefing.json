@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "edition": "kr",
+  "headline": "집값 양극화, 상위 1% 문턱 껑충",
+  "issue_title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+  "sources": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12243809",
+      "published": "2026-12-27T22:17:55+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/27/rcv.YNA.20261227.PYH2026122705130001300_R.jpg"
+      ]
+    },
+    {
+      "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2026122742861",
+      "published": "2026-12-27T20:35:54+09:00",
+      "images": []
+    },
+    {
+      "title": "부동산 상위 1% 기준선 34억…집값 상승 영향에 1년새 4억↑",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612273906i",
+      "published": "2026-12-27T14:02:10+09:00",
+      "images": []
+    },
+    {
+      "title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225000200002",
+      "published": "2026-12-27T05:51:00+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/03/17/PYH2026031714170001300_P2.jpg",
+        "https://img.yna.co.kr/etc/graphic/YH/2026/12/27/GYH2026122700020004400_P2.jpg",
+        "https://img.yna.co.kr/photo/yna/YH/2026/08/02/PYH2026080205360001300_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "상위 1% 진입 기준 34억원",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "집값 상승이 가른 자산 격차",
+      "source": "매일경제"
+    },
+    {
+      "title": "심화하는 자산 양극화",
+      "source": "연합뉴스"
+    }
+  ]
+}
