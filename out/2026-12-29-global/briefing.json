@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-29",
+  "edition": "global",
+  "headline": "쿠바 공습, 시장은 놀라지 않았다",
+  "issue_title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
+  "sources": [
+    "WSJ"
+  ],
+  "article_count": 5,
+  "articles": [
+    {
+      "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+      "published": "2026-12-29T06:14:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+      "published": "2026-12-29T05:24:00+09:00",
+      "images": []
+    },
+    {
+      "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
+      "published": "2026-12-29T05:21:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-85641015"
+      ]
+    },
+    {
+      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "published": "2026-12-29T04:49:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-34159542"
+      ]
+    },
+    {
+      "title": "Dollar Strengthens After U.S. Attack on Cuba",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+      "published": "2026-12-29T04:00:00+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "미국, 쿠바 아바나 해군 조선소 공격",
+      "source": "WSJ"
+    },
+    {
+      "title": "지정학적 리스크, 다시 수면 위로",
+      "source": "WSJ"
+    },
+    {
+      "title": "국채는 잠잠, 주식·유가는 흔들",
+      "source": "WSJ"
+    },
+    {
+      "title": "안전자산 선호, 달러만 웃었다",
+      "source": "WSJ"
+    }
+  ]
+}
