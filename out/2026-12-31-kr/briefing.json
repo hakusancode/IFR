@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-31",
+  "edition": "kr",
+  "headline": "구글마저 뚫렸다…AI패권 전쟁의 민낯",
+  "issue_title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+  "sources": [
+    "매일경제",
+    "한국경제"
+  ],
+  "article_count": 3,
+  "articles": [
+    {
+      "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612302195i",
+      "published": "2026-12-30T22:30:10+09:00",
+      "images": []
+    },
+    {
+      "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/202612302184i",
+      "published": "2026-12-30T20:54:46+09:00",
+      "images": []
+    },
+    {
+      "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/it/12245656",
+      "published": "2026-12-30T06:58:14+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.2bd2800d1ef64bd2ad5da773b0f88dcc_R.png"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "구글, 차세대 AI 코드 도난당해",
+      "source": "매일경제"
+    },
+    {
+      "title": "엔비디아 최대 고객이 최대 경쟁자로",
+      "source": "한국경제"
+    },
+    {
+      "title": "보안업계, 데이터 유출보다 더 걱정하는 것",
+      "source": "한국경제"
+    },
+    {
+      "title": "AI 기술 탈취 경쟁, 다음 라운드는",
+      "source": "매일경제"
+    }
+  ]
+}
