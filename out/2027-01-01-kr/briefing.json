@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-01",
+  "edition": "kr",
+  "headline": "한은 지방이전, 1만명이 거리로",
+  "issue_title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+  "sources": [
+    "매일경제",
+    "연합뉴스"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261231145000004",
+      "published": "2026-12-31T17:45:58+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/12/21/44/PCM20261221000044990_P2.jpg"
+      ]
+    },
+    {
+      "title": "“강제 이전 즉각 철회”…한은·예보 등 6개 금융기관 노조, 1만명 대규모 집회",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12246923",
+      "published": "2026-12-31T14:46:49+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.9e0e6afbe1354d819b3e975954ece07d_R.jpg"
+      ]
+    },
+    {
+      "title": "“금감원 남기고 한은 옮기는 이유 대봐라”…지방이전 6개기관 뭉쳤다",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12246845",
+      "published": "2026-12-31T13:26:20+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.523da1c42b364f4796451e5425cec6ce_R.png"
+      ]
+    },
+    {
+      "title": "한은·예보 등 6개 기관 노조 광화문 집결…지방이전 철회 촉구",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261231079500002",
+      "published": "2026-12-31T11:59:25+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107830001300_P2.jpg"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "title": "광화문에 모인 금융공기업 노동자들",
+      "source": "매일경제·연합뉴스"
+    },
+    {
+      "title": "선정 기준도 비용도 모른다",
+      "source": "매일경제"
+    },
+    {
+      "title": "보복 이전설 영상엔 경찰 내사",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "1차 이전 빚도 못 갚았는데",
+      "source": "매일경제"
+    }
+  ]
+}
