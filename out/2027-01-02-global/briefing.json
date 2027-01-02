@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-02",
+  "edition": "global",
+  "headline": "작은 마을 은행들, 새 CEO를 못 구한다",
+  "issue_title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+  "sources": [
+    "The Economist",
+    "WSJ"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+      "published": "2027-01-01T19:30:00+09:00",
+      "images": [
+        "https://images.wsj.net/im-16984517"
+      ]
+    },
+    {
+      "title": "In praise of pessimistic newspapers",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+      "published": "2026-12-30T20:23:28+09:00",
+      "images": []
+    },
+    {
+      "title": "Which stock markets did best in 2026?",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+      "published": "2026-12-30T20:20:53+09:00",
+      "images": []
+    },
+    {
+      "title": "AI doesn’t seem to have lifted productivity",
+      "source": "The Economist",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "published": "2026-12-30T20:08:31+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "지역은행들, 후임 CEO 못 구해 비상",
+      "source": "WSJ"
+    },
+    {
+      "title": "화려한 금융권으로 인재 유출",
+      "source": "WSJ"
+    },
+    {
+      "title": "리더십 공백 장기화 우려",
+      "source": "WSJ"
+    }
+  ]
+}
