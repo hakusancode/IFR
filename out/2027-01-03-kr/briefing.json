@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-03",
+  "edition": "kr",
+  "headline": "이란 공습 재개, 기름값에 비상벨 울리다",
+  "issue_title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+  "sources": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+  ],
+  "article_count": 4,
+  "articles": [
+    {
+      "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20270102067100002",
+      "published": "2027-01-02T19:03:22+09:00",
+      "images": [
+        "https://img.yna.co.kr/photo/cms/2026/09/15/18/PCM20260915000218990_P2.jpg"
+      ]
+    },
+    {
+      "title": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12248019",
+      "published": "2027-01-02T16:20:56+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202701/02/news-p.v1.20270102.2af295d7e7f34357a2dfb32eae4b75f3_R.jpg"
+      ]
+    },
+    {
+      "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",
+      "source": "매일경제",
+      "link": "https://www.mk.co.kr/news/economy/12248007",
+      "published": "2027-01-02T15:22:19+09:00",
+      "images": [
+        "https://pimg.mk.co.kr/news/cms/202701/02/news-p.v1.20270102.9bcf1c95b3cd43e8b664ef558c0d9a4f_R.jpg"
+      ]
+    },
+    {
+      "title": "휘발유 최고가격제 풀자마자 이란 공습…정부 '비상'",
+      "source": "한국경제",
+      "link": "https://www.hankyung.com/article/2027010259177",
+      "published": "2027-01-02T14:02:34+09:00",
+      "images": []
+    }
+  ],
+  "cards": [
+    {
+      "title": "미국·이스라엘, 이란 공습 재개",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "휘발유 최고가격제, 해제 이틀 만에 재검토",
+      "source": "매일경제"
+    },
+    {
+      "title": "정부 '비상' 선언, 시장 술렁",
+      "source": "한국경제"
+    },
+    {
+      "title": "관건은 유가 향방과 정부 대응 속도",
+      "source": "연합뉴스"
+    }
+  ]
+}
